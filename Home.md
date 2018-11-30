@@ -8,3 +8,6 @@ If the user decided they want to view all the employees in the database, they ca
 
 Clicking on an employees 'View Employees Details' bring the user to a page that displays all details about that employee. Here you can choose whether you want to edit or delete this employee.
 ![empdetails](https://github.com/rachelmcclelland/DataRepresProject/blob/master/src/assets/images/image3.PNG)
+
+If the user chooses to press the delete button, then this employee will be deleted from the database. Or if the user clicks on edit, then they will be brought to the edit page and be prompted to fill in the correct details that they can then save and overwrite the previous details.
+![editpage](https://github.com/rachelmcclelland/DataRepresProject/blob/master/src/assets/images/image4.PNG)
